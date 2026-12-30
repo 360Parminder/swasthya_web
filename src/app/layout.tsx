@@ -14,48 +14,41 @@ const roboto = Roboto({
   display: 'swap',
 });
 
-const OG_IMAGE =
-  'https://res.cloudinary.com/dvo4tvvgb/image/upload/w_1200,h_630,c_fill/v1798623063/Swathya_Light_mode_dmo51b.png';
-
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.swasthya.pro'),
-  title: {
-    default: 'Swasthya - Smart Health Monitoring Powered by AI',
-    template: '%s | Swasthya',
-  },
+  metadataBase: new URL("https://www.swasthya.pro"),
+  title: "Swasthya - Family Medication & Health Tracker",
   description:
-    'Swasthya transforms your health tracking with AI-powered insights. Monitor vitals, track nutrition, analyze sleep, and achieve your wellness goals.',
+    "Track medications, schedules, and health details for you and your family in one place — keeping daily care calm and organized, not chaotic.",
   icons: {
-    icon: '/Swasthya.png',
-    shortcut: '/Swasthya.png',
-    apple: '/Swasthya.png',
-  },
-  alternates: {
-    canonical: '/',
+    icon: "/Swasthya.png",
+    shortcut: "/Swasthya.png",
+    apple: "/Swasthya.png",
   },
   openGraph: {
-    title: 'Swasthya - Smart Health Monitoring Powered by AI',
+    title: "Swasthya - Family Medication & Health Tracker",
     description:
-      'Swasthya transforms your health tracking with AI-powered insights. Monitor vitals, track nutrition, analyze sleep, and achieve your wellness goals.',
-    url: 'https://www.swasthya.pro',
-    siteName: 'Swasthya',
+      "Track medications, schedules, and health details for you and your family in one place — keeping daily care calm and organized, not chaotic.",
+    url: "https://www.swasthya.pro",
+    siteName: "Swasthya",
     images: [
       {
-        url: OG_IMAGE,
+        url: "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798623063/Swathya_Light_mode_dmo51b.png",
         width: 1200,
         height: 630,
-        alt: 'Swasthya - Smart Health Monitoring Powered by AI',
+        alt: "Swasthya - Family Medication & Health Tracker",
       },
     ],
-    locale: 'en_US',
-    type: 'website',
+    locale: "en_US",
+    type: "website",
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Swasthya - Smart Health Monitoring Powered by AI',
+    card: "summary_large_image",
+    title: "Swasthya - Family Medication & Health Tracker",
     description:
-      'Swasthya transforms your health tracking with AI-powered insights. Monitor vitals, track nutrition, analyze sleep, and achieve your wellness goals.',
-    images: [OG_IMAGE],
+      "Track medications, schedules, and health details for you and your family in one place — keeping daily care calm and organized, not chaotic.",
+    images: [
+      "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798623063/Swathya_Light_mode_dmo51b.png",
+    ],
   },
 };
 

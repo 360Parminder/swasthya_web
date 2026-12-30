@@ -16,7 +16,7 @@ const About = () => {
     { number: "1M+", label: "Active Users", icon: <UserGroupIcon size={24} /> },
     { number: "50+", label: "Countries Supported", icon: <Globe02Icon size={24} /> },
     { number: "99.4%", label: "User Satisfaction", icon: <FavouriteIcon size={24} /> },
-    { number: "24/7", label: "Proactive AI Guidance", icon: <Award01Icon size={24} /> }
+    { number: "24/7", label: "Medication Reminders", icon: <Award01Icon size={24} /> }
   ];
 
   return (
@@ -75,7 +75,7 @@ const About = () => {
                 Most health applications are cluttered and tedious to update. At Swasthya, we believe personal well-being should feel as smooth and natural as glancing at your calendar.
               </p>
               <p className="text-gray-500 text-sm leading-relaxed">
-                We blend Apple-quality craftsmanship, state-of-the-art AI parsing, and clinical data models to give you real peace of mind.
+                We combine clean, thoughtful design with simple medication schedules and family care tools to keep your daily health organized without the chaos.
               </p>
             </div>
 
