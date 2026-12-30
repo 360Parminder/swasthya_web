@@ -12,27 +12,31 @@ import notificationPermission from './notification_permission.png';
 import sleepRoutineDetails from './sleep_routine_details.png';
 import sleepScheduleCalculator from './sleep_schedule_calculator.png';
 import userProfileBiometrics from './user_profile_biometrics.png';
-import swasthyaLogo from './swasthya.png';
-import iphoneFrame from './iphone_frame.png';
+import swasthyaLogoAsset from './swasthya.png';
+import iphoneFrameAsset from './iphone_frame.png';
+
+const toSrc = (asset) => (typeof asset === 'string' ? asset : asset?.src || '');
+
+export const swasthyaLogo = toSrc(swasthyaLogoAsset);
+export const iphoneFrame = toSrc(iphoneFrameAsset);
 
 export const AppScreenshots = {
-  homeDashboard,
-  medicationSchedule,
-  medicationHistory,
-  addMedication,
-  addMedicationDatepicker,
-  careCircleMedications,
-  careCircleConnections,
-  careCircleInvitations,
-  refillAlerts,
-  notificationsAlerts,
-  notificationPermission,
-  sleepRoutineDetails,
-  sleepScheduleCalculator,
-  userProfileBiometrics,
+  homeDashboard: toSrc(homeDashboard),
+  medicationSchedule: toSrc(medicationSchedule),
+  medicationHistory: toSrc(medicationHistory),
+  addMedication: toSrc(addMedication),
+  addMedicationDatepicker: toSrc(addMedicationDatepicker),
+  careCircleMedications: toSrc(careCircleMedications),
+  careCircleConnections: toSrc(careCircleConnections),
+  careCircleInvitations: toSrc(careCircleInvitations),
+  refillAlerts: toSrc(refillAlerts),
+  notificationsAlerts: toSrc(notificationsAlerts),
+  notificationPermission: toSrc(notificationPermission),
+  sleepRoutineDetails: toSrc(sleepRoutineDetails),
+  sleepScheduleCalculator: toSrc(sleepScheduleCalculator),
+  userProfileBiometrics: toSrc(userProfileBiometrics),
   swasthyaLogo,
   iphoneFrame,
 };
 
-export { swasthyaLogo, iphoneFrame };
 export default AppScreenshots;

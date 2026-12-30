@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { AppLogo, AppStoreBadge } from '../Components/AppLogo';
@@ -13,19 +15,19 @@ import {
   ArrowDown01Icon,
   ArrowRight01Icon
 } from 'hugeicons-react';
-import { Link } from 'react-router-dom';
 import clsx from 'clsx';
 
 const HomeScreen = () => {
   // Intro animation states: 'center' -> 'settled'
   const [introStep, setIntroStep] = useState('center');
-  const [centerOffset, setCenterOffset] = useState(() => (typeof window !== 'undefined' ? window.innerHeight / 2 - 190 : 220));
+  const [centerOffset, setCenterOffset] = useState(220);
 
   useEffect(() => {
-    // Update center offset on window resize
+    // Update center offset on mount and window resize
     const handleResize = () => {
       setCenterOffset(window.innerHeight / 2 - 190);
     };
+    handleResize();
     window.addEventListener('resize', handleResize);
 
     // Step 1: Hold in center gracefully for 1.1s

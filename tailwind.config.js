@@ -1,8 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   darkMode: 'class',
   theme: {
@@ -22,9 +21,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['"Roboto"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
-        display: ['"Roboto"', 'sans-serif'],
-        roboto: ['"Roboto"', 'sans-serif'],
+        sans: ['var(--font-roboto)', '"Roboto"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+        display: ['var(--font-roboto)', '"Roboto"', 'sans-serif'],
+        roboto: ['var(--font-roboto)', '"Roboto"', 'sans-serif'],
       },
       boxShadow: {
         'subtle': '0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02)',
