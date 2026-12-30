@@ -1,10 +1,12 @@
+'use client';
+
 import React from 'react';
 import { 
   Linkedin01Icon,
   InstagramIcon, 
   NewTwitterIcon
 } from 'hugeicons-react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { AppLogo } from './AppLogo';
 import clsx from 'clsx';
 
@@ -15,7 +17,7 @@ const Footer = () => {
         
         {/* Top Row: Logo Left, Social Icons Right */}
         <div className={clsx('flex', 'justify-between', 'items-center')}>
-          <Link to="/" className={clsx('flex', 'items-center', 'group')}>
+          <Link href="/" className={clsx('flex', 'items-center', 'group')}>
             <AppLogo size="header" showText={true} />
           </Link>
 
@@ -92,22 +94,22 @@ const Footer = () => {
         {/* Bottom Row: Links Left, Copyright Right */}
         <div className={clsx('flex', 'justify-between', 'items-center', 'text-xs', 'text-gray-500', 'font-medium')}>
           <div className={clsx('flex', 'items-center', 'space-x-6', 'flex-wrap', 'gap-y-2')}>
-            <Link to="/features" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            <Link href="/features" className={clsx('hover:text-gray-900', 'transition-colors')}>
               Features
             </Link>
-            <Link to="/showcase" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            <Link href="/showcase" className={clsx('hover:text-gray-900', 'transition-colors')}>
               Showcase
             </Link>
-            {/* <Link to="/mockups" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            {/* <Link href="/mockups" className={clsx('hover:text-gray-900', 'transition-colors')}>
               Store Mockups
             </Link> */}
-            <Link to="/about" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            <Link href="/about" className={clsx('hover:text-gray-900', 'transition-colors')}>
               About
             </Link>
-            <Link to="/contact" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            <Link href="/contact" className={clsx('hover:text-gray-900', 'transition-colors')}>
               Contact
             </Link>
-            <Link to="/privacy" className={clsx('hover:text-gray-900', 'transition-colors')}>
+            <Link href="/privacy" className={clsx('hover:text-gray-900', 'transition-colors')}>
               Privacy Policy
             </Link>
           </div>

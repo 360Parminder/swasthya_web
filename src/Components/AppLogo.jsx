@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import { motion } from 'framer-motion';
 import clsx from 'clsx';
@@ -44,12 +46,12 @@ export const AppLogo = ({
     <div className={`flex ${isRowLayout ? 'flex-row items-center' : 'flex-col items-center'} ${className}`}>
       {/* App Logo Image bundled by Vite */}
       <img
-        src={swasthyaLogo || '/swasthya.png'}
+        src={swasthyaLogo || '/Swasthya.png'}
         alt="Swasthya Logo"
         onError={(e) => {
           // Fallback if direct bundle resolution encounters static path variations
-          if (e.currentTarget.src !== '/swasthya.png') {
-            e.currentTarget.src = '/swasthya.png';
+          if (e.currentTarget.src !== '/Swasthya.png') {
+            e.currentTarget.src = '/Swasthya.png';
           }
         }}
         className={`${getIconSize()} object-contain drop-shadow-sm select-none`}

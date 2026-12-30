@@ -1,11 +1,13 @@
+'use client';
+
 import { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { usePathname } from 'next/navigation';
 
 const ScrollToTop = () => {
-  const { pathname, hash } = useLocation();
+  const pathname = usePathname();
 
   useEffect(() => {
-    // If there is an in-page hash anchor (e.g. #download, #benefits)
+    const hash = window.location.hash;
     if (hash) {
       const element = document.querySelector(hash);
       if (element) {
@@ -13,10 +15,9 @@ const ScrollToTop = () => {
         return;
       }
     }
-    
-    // Otherwise immediately scroll to the top of the page on route change
+
     window.scrollTo(0, 0);
-  }, [pathname, hash]);
+  }, [pathname]);
 
   return null;
 };
