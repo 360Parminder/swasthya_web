@@ -24,7 +24,7 @@ const MOCKUP_SLIDES = [
     screenType: "home-dashboard",
     phoneTransform: "translate-y-4 hover:translate-y-2",
     accentArrow: "blue",
-    footerBadges: ["AI Dose Schedule", "Restorative Sleep", "Care Circle"],
+    footerBadges: ["Dose Schedule", "Restorative Sleep", "Care Circle"],
   },
   {
     id: 2,

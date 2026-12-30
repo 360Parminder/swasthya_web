@@ -4,7 +4,7 @@ import About from '@/views/About';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Learn about the mission and team behind Swasthya, smart health monitoring powered by AI.',
+    'Learn about the mission behind Swasthya — tracking medications and health details for you and your family without the chaos.',
 };
 
 export default function AboutPage() {

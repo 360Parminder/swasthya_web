@@ -83,7 +83,7 @@ const SCREENS_DATA = [
     categoryLabel: 'Medication',
     screenType: 'refill-alerts',
     image: AppScreenshots.refillAlerts,
-    description: 'Smart AI forecast calculates remaining days of supply and sends preemptive reminders before pills run dry.',
+    description: 'Automatic refill tracking calculates remaining days of supply and sends timely reminders before pills run dry.',
     features: ['Depletion run-out date', 'Pharmacy 1-tap reorder', 'Supply threshold triggers'],
   },
   {
