@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     siteName: "Swasthya",
     images: [
       {
-        url: "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798655978/Swathya_og.png",
+        url: "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798656641/Swathya_og_gzojos.png",
         width: 1200,
         height: 630,
         alt: "Swasthya - Family Medication & Health Tracker",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description:
       "Track medications, schedules, and health details for you and your family in one place — keeping daily care calm and organized, not chaotic.",
     images: [
-      "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798655978/Swathya_og.png",
+      "https://res.cloudinary.com/dvo4tvvgb/image/upload/v1798656641/Swathya_og_gzojos.png",
     ],
   },
 };
